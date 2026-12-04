@@ -3,7 +3,7 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,python,go,rust,linux,neovim" alt="Tech Stack" />
 </p>
-### Stats
+## Stats
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=aavren&color=7aa2f7&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
