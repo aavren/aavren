@@ -11,7 +11,7 @@
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,go,qt,linux,bash,rust,python,git,github,cmake" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,go,qt,linux,bash,,git,github,cmake" alt="Tech Stack" />
 </p>
 
 ## Currently Working With
